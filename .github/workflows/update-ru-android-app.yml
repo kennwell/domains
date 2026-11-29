@@ -24,7 +24,7 @@ jobs:
         env:
           SOURCE_URL: https://raw.githubusercontent.com/legiz-ru/mihomo-rule-sets/main/other/ru-app-list.yaml
         run: |
-          output=ru-android-app.yaml
+          output=app-ru-android.yaml
           temp_dir=$(mktemp -d)
           trap 'rm -rf "$temp_dir"' EXIT
 
@@ -58,7 +58,7 @@ jobs:
       - name: Commit and push if changed
         shell: bash
         run: |
-          git add ru-android-app.yaml
+          git add app-ru-android.yaml
           if git diff --cached --quiet; then
             exit 0
           fi
