@@ -1,0 +1,71 @@
+name: Update RU Android App List
+
+on:
+  schedule:
+    - cron: '30 */8 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: update-ru-android-app
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GH_PAT }}
+
+      - name: Fetch and filter Android app list
+        shell: bash
+        env:
+          SOURCE_URL: https://raw.githubusercontent.com/legiz-ru/mihomo-rule-sets/main/other/ru-app-list.yaml
+        run: |
+          output=ru-android-app.yaml
+          temp_dir=$(mktemp -d)
+          trap 'rm -rf "$temp_dir"' EXIT
+
+          curl --fail --silent --show-error --location --max-time 60 \
+            "$SOURCE_URL" --output "$temp_dir/source.yaml"
+          source_hash=$(sha256sum "$temp_dir/source.yaml" | cut -d ' ' -f 1)
+
+          if [ -f "$output" ] && grep -Fqx "# Source-SHA256: $source_hash" "$output"; then
+            echo 'Android app list source is unchanged.'
+            exit 0
+          fi
+
+          if ! awk -v source_hash="$source_hash" '
+            NR == 1 {
+              if ($0 != "payload:") exit 1
+              print "# Source-SHA256: " source_hash
+              print
+              next
+            }
+            /^  - PROCESS-NAME,com\.yandex\.browser(\.lite)?$/ { next }
+            /^  - PROCESS-NAME,[A-Za-z0-9_.]+$/ { print; rules++; next }
+            /^[[:space:]]*(#.*)?$/ { print; next }
+            { exit 1 }
+            END { if (!rules) exit 1 }
+          ' "$temp_dir/source.yaml" > "$temp_dir/filtered.yaml"; then
+            echo '::error::Unexpected Android app list format or empty filtered payload.'
+            exit 1
+          fi
+          mv "$temp_dir/filtered.yaml" "$output"
+
+      - name: Commit and push if changed
+        shell: bash
+        run: |
+          git add ru-android-app.yaml
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update RU Android app list'
+          git pull --rebase origin main
+          git push origin HEAD:main
