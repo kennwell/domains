@@ -9,7 +9,7 @@ concurrency:
   group: update-ru-android-app
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   update:
@@ -18,8 +18,6 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GH_PAT }}
 
       - name: Fetch and filter Android app list
         shell: bash
