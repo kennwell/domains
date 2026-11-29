@@ -1,7 +1,7 @@
 # Source: https://raw.githubusercontent.com/ancored/ru-mobile-whitelist/release/ru-mobile-whitelist-sni.txt
 # Repo: https://github.com/ancored/ru-mobile-whitelist
 # Exceptions: whitelist-exceptions.lst
-# Source-SHA256: 495220a3c376a8d36797eeadf19d5a9ed54dd11c8a1449175057039c2e09425c
+# Source-SHA256: 604243a735f6bad5b1af5070220cf2d9b6498c6af8053673448ac49e49a952f3
 +.1c-bitrix.ru
 +.1c.ru
 +.1cfresh.com
@@ -361,6 +361,10 @@
 +.engels-city.ru
 +.enterly.ru
 +.epd-portal.ru
++.epdg.epc.mnc001.mcc250.pub.3gppnetwork.org
++.epdg.epc.mnc002.mcc250.pub.3gppnetwork.org
++.epdg.epc.mnc020.mcc250.pub.3gppnetwork.org
++.epdg.epc.mnc099.mcc250.pub.3gppnetwork.org
 +.epicevents.gg
 +.er.ru
 +.era-invest.ru
