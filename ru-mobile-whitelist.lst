@@ -1,7 +1,7 @@
 # Source: https://raw.githubusercontent.com/ancored/ru-mobile-whitelist/release/ru-mobile-whitelist-sni.txt
 # Repo: https://github.com/ancored/ru-mobile-whitelist
 # Exceptions: whitelist-exceptions.lst
-# Source-SHA256: 604243a735f6bad5b1af5070220cf2d9b6498c6af8053673448ac49e49a952f3
+# Source-SHA256: 1f3ec8a75c3af9cd4606ae5b5eaef47074e6bd287e9eb08f56d4792267adc369
 +.1c-bitrix.ru
 +.1c.ru
 +.1cfresh.com
