@@ -1,0 +1,362 @@
+# Приложения маршрутизации, прокси, VPN и туннелирования (macOS и Windows) для обхода TUN (DIRECT),
+# чтобы избежать зацикливания трафика (routing loop) и двойного туннелирования.
+# Совместимо со Stash (macOS) и mihomo / Clash Meta (macOS, Windows).
+#
+# Торрент-клиенты и менеджеры закачек вынесены в отдельный список (legiz-ru torrent-clients.yaml).
+# https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt
+# https://raw.githubusercontent.com/legiz-ru/mihomo-rule-sets/main/other/torrent-clients.yaml
+
+payload:
+  # ============================================
+  # Mihomo / Clash ядра и локальные прокси-демоны
+  # ============================================
+  - PROCESS-NAME,mihomo
+  - PROCESS-NAME,mihomo-local
+  - PROCESS-NAME,mihomo-alpha
+  - PROCESS-NAME,mihomo*
+  - PROCESS-NAME,mihomo.exe
+  - PROCESS-NAME,mihomo-alpha.exe
+  - PROCESS-NAME,mihomo-windows-amd64.exe
+  - PROCESS-NAME,mihomo-windows-amd64-compatible.exe
+  - PROCESS-NAME,mihomo-windows-amd64-v3.exe
+  - PROCESS-NAME,mihomo-windows-arm64.exe
+  - PROCESS-NAME,clash
+  - PROCESS-NAME,clash-meta
+  - PROCESS-NAME,clash-meta-alpha
+  - PROCESS-NAME,clash.exe
+  - PROCESS-NAME,Clash.exe
+  - PROCESS-NAME,clash-meta.exe
+  - PROCESS-NAME,clash-meta-alpha.exe
+  - PROCESS-NAME,clash-windows-amd64.exe
+  - PROCESS-NAME,Clash.Meta-windows-amd64.exe
+  - PROCESS-NAME,Clash.Meta-windows-amd64-compatible.exe
+
+
+  # ============================================
+  # GUI-клиенты на базе Mihomo / Clash / Surge / Stash
+  # ============================================
+  # Clash Verge Rev / Clash Verge
+  - PROCESS-NAME,clash-verge
+  - PROCESS-NAME,verge-mihomo
+  - PROCESS-NAME,verge-mihomo-alpha
+  - PROCESS-NAME,clash-verge-service
+  - PROCESS-NAME,clash-verge.exe
+  - PROCESS-NAME,Clash Verge.exe
+  - PROCESS-NAME,verge-mihomo.exe
+  - PROCESS-NAME,verge-mihomo-alpha.exe
+  - PROCESS-NAME,clash-verge-service.exe
+
+  # Koala Clash
+  - PROCESS-NAME,koala-clash
+  - PROCESS-NAME,koala-mihomo
+  - PROCESS-NAME,koala-mihomo-alpha
+  - PROCESS-NAME,koala-clash-service
+  - PROCESS-NAME,koala-clash.exe
+  - PROCESS-NAME,Koala Clash.exe
+  - PROCESS-NAME,koala-mihomo.exe
+  - PROCESS-NAME,koala-mihomo-alpha.exe
+  - PROCESS-NAME,koala-clash-service.exe
+
+  # FlClash
+  - PROCESS-NAME,FlClash
+  - PROCESS-NAME,FlClashCore
+  - PROCESS-NAME,FlClash.exe
+  - PROCESS-NAME,FlClashCore.exe
+
+  # Clash Mi
+  - PROCESS-NAME,Clash Mi
+  - PROCESS-NAME,com.nebula.clashmi.clashmiServiceSE
+  - PROCESS-NAME,clashmi.exe
+  - PROCESS-NAME,clashmiService.exe
+
+  # Clash Nyanpasu, ClashX, Clash for Windows, Prizrak-Box
+  - PROCESS-NAME,clash-nyanpasu
+  - PROCESS-NAME,nyanpasu-service
+  - PROCESS-NAME,clash-nyanpasu.exe
+  - PROCESS-NAME,Clash Nyanpasu.exe
+  - PROCESS-NAME,nyanpasu-service.exe
+  - PROCESS-NAME,ClashX
+  - PROCESS-NAME,ClashX Pro
+  - PROCESS-NAME,ClashX Meta
+  - PROCESS-NAME,com.west2online.ClashX.ProxyConfigHelper
+  - PROCESS-NAME,Clash for Windows.exe
+  - PROCESS-NAME,Prizrak-Box
+  - PROCESS-NAME,prizrak-box
+  - PROCESS-NAME,Prizrak-Box.exe
+  - PROCESS-NAME,prizrak-box.exe
+
+  # Stash и Surge (macOS)
+  - PROCESS-NAME,Stash
+  - PROCESS-NAME,stash-cli
+  - PROCESS-NAME,ws.stash.app.mac.daemon.helper
+  - PROCESS-NAME,Surge
+  - PROCESS-NAME,Surge 2
+  - PROCESS-NAME,Surge 3
+  - PROCESS-NAME,Surge 4
+  - PROCESS-NAME,Surge 5
+  - PROCESS-NAME,com.nssurge.surge-mac.ne
+
+  # ============================================
+  # Универсальные VPN / VLESS / Sing-box / Xray GUI-клиенты
+  # ============================================
+  # Happ и INCY
+  - PROCESS-NAME,Happ
+  - PROCESS-NAME,HAPP
+  - PROCESS-NAME,HAPP Plus
+  - PROCESS-NAME,HAPP*
+  - PROCESS-NAME,HappMenuBar
+  - PROCESS-NAME,happ
+  - PROCESS-NAME,happd
+  - PROCESS-NAME,Happ.exe
+  - PROCESS-NAME,happ.exe
+  - PROCESS-NAME,happd.exe
+  - PROCESS-NAME,happ-svc.exe
+  - PROCESS-NAME,INCY
+  - PROCESS-NAME,incy
+  - PROCESS-NAME,INCY.exe
+  - PROCESS-NAME,incy.exe
+
+  # Hiddify и Karing
+  - PROCESS-NAME,Hiddify
+  - PROCESS-NAME,hiddify
+  - PROCESS-NAME,HiddifyCli
+  - PROCESS-NAME,Hiddify.exe
+  - PROCESS-NAME,HiddifyNext.exe
+  - PROCESS-NAME,HiddifyCli.exe
+  - PROCESS-NAME,HiddifyService.exe
+  - PROCESS-NAME,Karing
+  - PROCESS-NAME,karingService
+  - PROCESS-NAME,karing.exe
+  - PROCESS-NAME,karingService.exe
+
+  # AmneziaVPN и AmneziaWG
+  - PROCESS-NAME,AmneziaVPN
+  - PROCESS-NAME,AmneziaVPN-service
+  - PROCESS-NAME,AmneziaVPN.exe
+  - PROCESS-NAME,AmneziaVPN-service.exe
+  - PROCESS-NAME,AmneziaWG
+  - PROCESS-NAME,AmneziaWG.exe
+  - PROCESS-NAME,amneziawg.exe
+  - PROCESS-NAME,amneziawg-go
+  - PROCESS-NAME,amneziawg-go.exe
+  - PROCESS-NAME,ck-client
+  - PROCESS-NAME,ck-client.exe
+
+  # v2rayN, Throne (бывш. NekoRay / NekoBox), v2RayTun, V2Box, Foxray, InvisibleMan, Streisand, Outline
+  - PROCESS-NAME,v2rayN
+  - PROCESS-NAME,v2rayN.exe
+  - PROCESS-NAME,Throne
+  - PROCESS-NAME,ThroneCore
+  - PROCESS-NAME,Throne.exe
+  - PROCESS-NAME,ThroneCore.exe
+  - PROCESS-NAME,nekoray
+  - PROCESS-NAME,nekoray_core
+  - PROCESS-NAME,nekobox
+  - PROCESS-NAME,nekobox_core
+  - PROCESS-NAME,nekoray.exe
+  - PROCESS-NAME,nekoray_core.exe
+  - PROCESS-NAME,nekobox.exe
+  - PROCESS-NAME,nekobox_core.exe
+  - PROCESS-NAME,v2RayTun
+  - PROCESS-NAME,v2RayTun.exe
+  - PROCESS-NAME,v2raytun.exe
+  - PROCESS-NAME,V2Box
+  - PROCESS-NAME,V2Box.exe
+  - PROCESS-NAME,FoxrayVPN
+  - PROCESS-NAME,Streisand
+  - PROCESS-NAME,InvisibleManXRay.exe
+  - PROCESS-NAME,Outline
+  - PROCESS-NAME,OutlineClient
+  - PROCESS-NAME,Outline.exe
+  - PROCESS-NAME,OutlineService.exe
+
+  # Sing-box, SFM, singbox-launcher
+  - PROCESS-NAME,sing-box
+  - PROCESS-NAME,sing-box.exe
+  - PROCESS-NAME,SFM
+  - PROCESS-NAME,io.nekohasekai.sfamt.system
+  - PROCESS-NAME,SFW.exe
+  - PROCESS-NAME,singbox-launcher
+  - PROCESS-NAME,singbox-launcher.exe
+
+  # ============================================
+  # Консольные ядра, протоколы и проксификаторы
+  # (включая список прокси-ядер из Loyalsoldier/clash-rules)
+  # ============================================
+  - PROCESS-NAME,xray
+  - PROCESS-NAME,xray.exe
+  - PROCESS-NAME,v2ray
+  - PROCESS-NAME,v2ray.exe
+  - PROCESS-NAME,hysteria
+  - PROCESS-NAME,hysteria.exe
+  - PROCESS-NAME,hysteria-windows-amd64.exe
+  - PROCESS-NAME,juicity-client
+  - PROCESS-NAME,juicity-client.exe
+  - PROCESS-NAME,juicity
+  - PROCESS-NAME,juicity.exe
+  - PROCESS-NAME,tuic
+  - PROCESS-NAME,tuic.exe
+  - PROCESS-NAME,tuic-client
+  - PROCESS-NAME,tuic-client.exe
+  - PROCESS-NAME,trojan
+  - PROCESS-NAME,trojan.exe
+  - PROCESS-NAME,trojan-go
+  - PROCESS-NAME,trojan-go.exe
+  - PROCESS-NAME,naive
+  - PROCESS-NAME,naive.exe
+  - PROCESS-NAME,naiveproxy
+  - PROCESS-NAME,naiveproxy.exe
+  - PROCESS-NAME,ss-local
+  - PROCESS-NAME,ss-local.exe
+  - PROCESS-NAME,ss-tunnel
+  - PROCESS-NAME,ss-tunnel.exe
+  - PROCESS-NAME,sslocal
+  - PROCESS-NAME,sslocal.exe
+  - PROCESS-NAME,shadowsocks
+  - PROCESS-NAME,shadowsocks.exe
+  - PROCESS-NAME,Shadowsocks.exe
+  - PROCESS-NAME,shadowsocksr
+  - PROCESS-NAME,shadowsocksr.exe
+  - PROCESS-NAME,v2ray-plugin
+  - PROCESS-NAME,v2ray-plugin.exe
+  - PROCESS-NAME,xray-plugin
+  - PROCESS-NAME,xray-plugin.exe
+  - PROCESS-NAME,obfs-local
+  - PROCESS-NAME,obfs-local.exe
+  - PROCESS-NAME,simple-obfs
+  - PROCESS-NAME,simple-obfs.exe
+  - PROCESS-NAME,mieru
+  - PROCESS-NAME,mieru.exe
+  - PROCESS-NAME,leaf
+  - PROCESS-NAME,leaf.exe
+  - PROCESS-NAME,brook
+  - PROCESS-NAME,brook.exe
+  - PROCESS-NAME,privoxy
+  - PROCESS-NAME,privoxy.exe
+  - PROCESS-NAME,Proxifier
+  - PROCESS-NAME,Proxifier.exe
+  - PROCESS-NAME,proxifier
+  - PROCESS-NAME,proxifier.exe
+  - PROCESS-NAME,ProxyCap.exe
+  - PROCESS-NAME,tun2socks
+  - PROCESS-NAME,tun2socks.exe
+  - PROCESS-NAME,go-tun2socks
+  - PROCESS-NAME,hev-socks5-tunnel
+  - PROCESS-NAME,hev-socks5-tunnel.exe
+  - PROCESS-NAME,frpc
+  - PROCESS-NAME,frpc.exe
+  - PROCESS-NAME,frps
+  - PROCESS-NAME,frps.exe
+  - PROCESS-NAME,cloudflared
+  - PROCESS-NAME,cloudflared.exe
+  - PROCESS-NAME,udp2raw
+  - PROCESS-NAME,udp2raw.exe
+  - PROCESS-NAME,udp2raw_mp
+  - PROCESS-NAME,udp2raw_mp.exe
+  - PROCESS-NAME,speeder
+  - PROCESS-NAME,speeder.exe
+  - PROCESS-NAME,speederv2
+  - PROCESS-NAME,speederv2.exe
+  - PROCESS-NAME,tinyvpn
+  - PROCESS-NAME,tinyvpn.exe
+
+  # ============================================
+  # Классические VPN, Mesh-сети и корпоративные VPN
+  # ============================================
+  # WireGuard и OpenVPN
+  - PROCESS-NAME,WireGuard
+  - PROCESS-NAME,wireguard.exe
+  - PROCESS-NAME,wireguard-go
+  - PROCESS-NAME,wireguard-go.exe
+  - PROCESS-NAME,WireGuardNetworkExtension
+  - PROCESS-NAME,wg
+  - PROCESS-NAME,wg.exe
+  - PROCESS-NAME,openvpn
+  - PROCESS-NAME,openvpn.exe
+  - PROCESS-NAME,openvpn-gui.exe
+  - PROCESS-NAME,openvpnserv.exe
+  - PROCESS-NAME,openvpnserv2.exe
+  - PROCESS-NAME,OpenVPNConnect
+  - PROCESS-NAME,OpenVPNConnect.exe
+  - PROCESS-NAME,ovpntray.exe
+  - PROCESS-NAME,Tunnelblick
+  - PROCESS-NAME,openvpnstart
+  - PROCESS-NAME,Viscosity
+  - PROCESS-NAME,viscosity.exe
+  - PROCESS-NAME,Pritunl
+  - PROCESS-NAME,Pritunl.exe
+  - PROCESS-NAME,pritunl-service
+  - PROCESS-NAME,pritunl-service.exe
+
+  # Cloudflare WARP
+  - PROCESS-NAME,Cloudflare WARP
+  - PROCESS-NAME,CloudflareWARP
+  - PROCESS-NAME,Cloudflare WARP.exe
+  - PROCESS-NAME,warp-svc
+  - PROCESS-NAME,warp-svc.exe
+  - PROCESS-NAME,warp-cli
+  - PROCESS-NAME,warp-cli.exe
+  - PROCESS-NAME,warp-taskbar.exe
+
+  # Mesh VPN (Tailscale, ZeroTier, NetBird, EasyTier, Radmin VPN)
+  - PROCESS-NAME,Tailscale
+  - PROCESS-NAME,Tailscale.exe
+  - PROCESS-NAME,tailscale
+  - PROCESS-NAME,tailscale.exe
+  - PROCESS-NAME,tailscaled
+  - PROCESS-NAME,tailscaled.exe
+  - PROCESS-NAME,io.tailscale.ipn.macsys.network-extension
+  - PROCESS-NAME,io.tailscale.ipn.macos.network-extension
+  - PROCESS-NAME,ZeroTier
+  - PROCESS-NAME,ZeroTier One
+  - PROCESS-NAME,zerotier-one
+  - PROCESS-NAME,zerotier-one.exe
+  - PROCESS-NAME,zerotier-one_x64.exe
+  - PROCESS-NAME,netbird
+  - PROCESS-NAME,netbird.exe
+  - PROCESS-NAME,netbird-ui
+  - PROCESS-NAME,netbird-ui.exe
+  - PROCESS-NAME,easytier-core
+  - PROCESS-NAME,easytier-core.exe
+  - PROCESS-NAME,easytier-gui
+  - PROCESS-NAME,easytier-gui.exe
+  - PROCESS-NAME,RadminVPN.exe
+  - PROCESS-NAME,RvControlSvc.exe
+  - PROCESS-NAME,RvGui.exe
+
+  # Корпоративные VPN (Cisco AnyConnect / Secure Client, FortiClient, GlobalProtect)
+  - PROCESS-NAME,vpnagentd
+  - PROCESS-NAME,vpnagent.exe
+  - PROCESS-NAME,vpnui
+  - PROCESS-NAME,vpnui.exe
+  - PROCESS-NAME,csc_ui
+  - PROCESS-NAME,csc_ui.exe
+  - PROCESS-NAME,FortiClient
+  - PROCESS-NAME,FortiClient.exe
+  - PROCESS-NAME,FortiTray
+  - PROCESS-NAME,FortiSSLVPNClient.exe
+  - PROCESS-NAME,GlobalProtect
+  - PROCESS-NAME,GlobalProtect.exe
+  - PROCESS-NAME,PanGPS
+  - PROCESS-NAME,PanGPS.exe
+  - PROCESS-NAME,PanGPA
+  - PROCESS-NAME,PanGPA.exe
+
+  # ============================================
+  # Локальные средства обхода DPI (ByeDPI, SpoofDPI, Zapret, GoodbyeDPI)
+  # ============================================
+  - PROCESS-NAME,ciadpi
+  - PROCESS-NAME,ciadpi.exe
+  - PROCESS-NAME,byedpi
+  - PROCESS-NAME,byedpi.exe
+  - PROCESS-NAME,spoofdpi
+  - PROCESS-NAME,spoofdpi.exe
+  - PROCESS-NAME,goodbyedpi.exe
+  - PROCESS-NAME,winws.exe
+  - PROCESS-NAME,nfqws
+  - PROCESS-NAME,tpws
+
+  # китайская качалка Xunlei
+  - PROCESS-NAME,p4pclient
+  - PROCESS-NAME,Thunder
+  - PROCESS-NAME,DownloadService

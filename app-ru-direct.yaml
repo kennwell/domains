@@ -1,0 +1,267 @@
+# Русские десктопные приложения (macOS и Windows) для маршрутизации напрямую (DIRECT / RU-PROXY).
+# Совместимо со Stash (macOS) и mihomo / Clash Meta (macOS, Windows).
+#
+# ВАЖНО: Браузеры (Яндекс Браузер / Yandex / browser.exe / Atom / Chromium-Gost)
+# намеренно НЕ включены, чтобы весь веб-трафик браузера не уходил в DIRECT мимо прокси.
+
+payload:
+  # ============================================
+  # Яндекс (без Яндекс Браузера)
+  # ============================================
+  # Яндекс Диск
+  - PROCESS-NAME,Yandex Disk
+  - PROCESS-NAME,Yandex.Disk
+  - PROCESS-NAME,Yandex.Disk.2
+  - PROCESS-NAME,yandex-disk
+  - PROCESS-NAME,YandexDisk.exe
+  - PROCESS-NAME,YandexDisk2.exe
+  - PROCESS-NAME,YandexDisk3.exe
+  - PROCESS-NAME,YandexDisk4.exe
+  - PROCESS-NAME,YandexDiskStarter.exe
+
+  # Яндекс Телемост
+  - PROCESS-NAME,Yandex Telemost
+  - PROCESS-NAME,Yandex.Telemost
+  - PROCESS-NAME,YandexTelemost.exe
+  - PROCESS-NAME,Yandex.Telemost.exe
+  - PROCESS-NAME,Telemost.exe
+
+  # Яндекс Музыка
+  - PROCESS-NAME,Яндекс Музыка
+  - PROCESS-NAME,Яндекс Музыка Helper
+  - PROCESS-NAME,Яндекс Музыка Helper (GPU)
+  - PROCESS-NAME,Яндекс Музыка Helper (Plugin)
+  - PROCESS-NAME,Яндекс Музыка Helper (Renderer)
+  - PROCESS-NAME,Яндекс Музыка*
+  - PROCESS-NAME,Yandex Music
+  - PROCESS-NAME,YandexMusic
+  - PROCESS-NAME,YandexMusic.exe
+  - PROCESS-NAME,Яндекс Музыка.exe
+
+  # Яндекс Мессенджер и утилиты ввода
+  - PROCESS-NAME,Yandex Messenger
+  - PROCESS-NAME,Yandex Messenger Helper
+  - PROCESS-NAME,Yandex Messenger*
+  - PROCESS-NAME,YandexMessenger.exe
+  - PROCESS-NAME,Punto Switcher
+  - PROCESS-NAME,PuntoSwitcher.exe
+  - PROCESS-NAME,ps64.exe
+  - PROCESS-NAME,Caramba Switcher
+  - PROCESS-NAME,Caramba Switcher Pro
+  - PROCESS-NAME,CarambaSwitcher.exe
+
+  # ============================================
+  # VK / Mail.ru / MAX (без браузера Atom)
+  # ============================================
+  # MAX (мессенджер)
+  - PROCESS-NAME,MAX
+  - PROCESS-NAME,Max
+  - PROCESS-NAME,max-service
+  - PROCESS-NAME,MAX.exe
+  - PROCESS-NAME,Max.exe
+  - PROCESS-NAME,max-service.exe
+
+  # Облако Mail.ru и Диск-О
+  - PROCESS-NAME,Cloud
+  - PROCESS-NAME,Mail.Ru Cloud
+  - PROCESS-NAME,ru.mail.cloudpc.FSE
+  - PROCESS-NAME,ru.mail.cloudpc.Helper
+  - PROCESS-NAME,Disk-O
+  - PROCESS-NAME,MailRuCloud.exe
+  - PROCESS-NAME,CloudMailRu.exe
+  - PROCESS-NAME,Disk-O.exe
+  - PROCESS-NAME,DiskO.exe
+  - PROCESS-NAME,MailRuUpdater.exe
+
+  # VK Мессенджер, VK Звонки, VK Teams, Сферум
+  - PROCESS-NAME,VK Messenger
+  - PROCESS-NAME,VK Messenger Helper
+  - PROCESS-NAME,VK Calls
+  - PROCESS-NAME,vk *
+  - PROCESS-NAME,ВКонтакте*
+  - PROCESS-NAME,VK.exe
+  - PROCESS-NAME,vk.exe
+  - PROCESS-NAME,VKMessenger.exe
+  - PROCESS-NAME,VKCalls.exe
+  - PROCESS-NAME,VK Teams
+  - PROCESS-NAME,VK Teams Helper
+  - PROCESS-NAME,vkteams
+  - PROCESS-NAME,VKTeams.exe
+  - PROCESS-NAME,vkteams.exe
+  - PROCESS-NAME,Myteam
+  - PROCESS-NAME,myteam.exe
+  - PROCESS-NAME,Сферум
+  - PROCESS-NAME,Sferum.exe
+  - PROCESS-NAME,ICQ.exe
+
+  # VK Play и Lesta Games (Игровой центр)
+  - PROCESS-NAME,VK Play
+  - PROCESS-NAME,VKPlay.exe
+  - PROCESS-NAME,GameCenter.exe
+  - PROCESS-NAME,Lesta Game Center
+  - PROCESS-NAME,LestaGameCenter.exe
+  - PROCESS-NAME,Lesta.exe
+  - PROCESS-NAME,lgc.exe
+  - PROCESS-NAME,lgc_api.exe
+  - PROCESS-NAME,WorldOfTanks.exe
+  - PROCESS-NAME,Tanki.exe
+  - PROCESS-NAME,Korabli.exe
+
+  # ============================================
+  # Удалённый доступ, ВКС и корпоративные мессенджеры
+  # ============================================
+  # RuDesktop и российские средства удалённого доступа
+  - PROCESS-NAME,rudesktop
+  - PROCESS-NAME,rudesktop.exe
+  - PROCESS-NAME,rudesktop-service.exe
+  - PROCESS-NAME,MoyAssistent.exe
+  - PROCESS-NAME,МойАссистент
+  - PROCESS-NAME,PRO32Connect
+  - PROCESS-NAME,PRO32Connect.exe
+  - PROCESS-NAME,rfusclient.exe
+  - PROCESS-NAME,rutview.exe
+
+  # Контур.Толк и сервисы СКБ Контур
+  - PROCESS-NAME,Толк
+  - PROCESS-NAME,Толк Helper
+  - PROCESS-NAME,Толк Helper (GPU)
+  - PROCESS-NAME,Толк Helper (Plugin)
+  - PROCESS-NAME,Толк Helper (Renderer)
+  - PROCESS-NAME,Толк*
+  - PROCESS-NAME,Толк.exe
+  - PROCESS-NAME,Kontur.Talk
+  - PROCESS-NAME,Kontur.Talk.exe
+  - PROCESS-NAME,ktalk.exe
+  - PROCESS-NAME,kontur.plugin
+  - PROCESS-NAME,Kontur.Plugin.exe
+  - PROCESS-NAME,Kontur.Plugin.Service.exe
+  - PROCESS-NAME,Kontur.Dostup.exe
+  - PROCESS-NAME,Kontur.Diag.exe
+
+  # СалютДжаз (SberJazz)
+  - PROCESS-NAME,Jazz
+  - PROCESS-NAME,Jazz Helper
+  - PROCESS-NAME,Jazz Helper (GPU)
+  - PROCESS-NAME,Jazz Helper (Plugin)
+  - PROCESS-NAME,Jazz Helper (Renderer)
+  - PROCESS-NAME,Jazz*
+  - PROCESS-NAME,Jazz.exe
+  - PROCESS-NAME,SaluteJazz
+  - PROCESS-NAME,SaluteJazz.exe
+  - PROCESS-NAME,SberJazz
+  - PROCESS-NAME,SberJazz.exe
+
+  # МТС Линк (Webinar), TrueConf, Пачка, Compass, eXpress, Dion, Squadus
+  - PROCESS-NAME,МТС Линк
+  - PROCESS-NAME,МТС Линк*
+  - PROCESS-NAME,MTS Link
+  - PROCESS-NAME,MTS Link Helper
+  - PROCESS-NAME,MTSLink.exe
+  - PROCESS-NAME,MTS Link.exe
+  - PROCESS-NAME,Webinar
+  - PROCESS-NAME,Webinar.exe
+  - PROCESS-NAME,TrueConf
+  - PROCESS-NAME,TrueConf Client
+  - PROCESS-NAME,TrueConf.exe
+  - PROCESS-NAME,TrueConfClient.exe
+  - PROCESS-NAME,Пачка
+  - PROCESS-NAME,Pachca
+  - PROCESS-NAME,Pachca Helper
+  - PROCESS-NAME,Pachca.exe
+  - PROCESS-NAME,Compass
+  - PROCESS-NAME,Compass Helper
+  - PROCESS-NAME,Compass.exe
+  - PROCESS-NAME,eXpress
+  - PROCESS-NAME,eXpress.exe
+  - PROCESS-NAME,Dion
+  - PROCESS-NAME,Dion.exe
+  - PROCESS-NAME,Squadus
+  - PROCESS-NAME,Squadus.exe
+
+  # ============================================
+  # ЭЦП, Криптография, 1С, ЭДО, Бухгалтерия и Офис
+  # ============================================
+  # КриптоПро, КриптоАРМ, Рутокен, JaCarta
+  - PROCESS-NAME,CryptoPro_ECP
+  - PROCESS-NAME,CryptoPro ECP Safari plug-in Extension
+  - PROCESS-NAME,CryptoPro CSP.exe
+  - PROCESS-NAME,cptools
+  - PROCESS-NAME,cptools.exe
+  - PROCESS-NAME,csptest.exe
+  - PROCESS-NAME,csptestf.exe
+  - PROCESS-NAME,cpconfig.exe
+  - PROCESS-NAME,ocsputil
+  - PROCESS-NAME,ocsputil.exe
+  - PROCESS-NAME,tsputil
+  - PROCESS-NAME,tsputil.exe
+  - PROCESS-NAME,nmcades
+  - PROCESS-NAME,nmcades.exe
+  - PROCESS-NAME,КриптоАРМ.exe
+  - PROCESS-NAME,CryptoARM.exe
+  - PROCESS-NAME,cryptoarm-gost
+  - PROCESS-NAME,cryptoarm-gost.exe
+  - PROCESS-NAME,rtAdmin
+  - PROCESS-NAME,rtAdmin.exe
+  - PROCESS-NAME,RutokenPlugin
+  - PROCESS-NAME,JaCartaManagementClient.exe
+  - PROCESS-NAME,npul.exe
+
+  # 1С:Предприятие
+  - PROCESS-NAME,1cv8
+  - PROCESS-NAME,1cv8c
+  - PROCESS-NAME,1cv8s
+  - PROCESS-NAME,1cv8.exe
+  - PROCESS-NAME,1cv8c.exe
+  - PROCESS-NAME,1cv8s.exe
+  - PROCESS-NAME,1cv77.exe
+  - PROCESS-NAME,1cestart.exe
+  - PROCESS-NAME,1ceinstaller.exe
+  - PROCESS-NAME,ragent.exe
+  - PROCESS-NAME,rmngr.exe
+  - PROCESS-NAME,rphost.exe
+
+  # СБИС (Saby) и Такском
+  - PROCESS-NAME,Saby
+  - PROCESS-NAME,SabyApp
+  - PROCESS-NAME,saby.exe
+  - PROCESS-NAME,SabyApp.exe
+  - PROCESS-NAME,sbis.exe
+  - PROCESS-NAME,sbis3plugin
+  - PROCESS-NAME,Sbis3Plugin
+  - PROCESS-NAME,sbis3plugin.exe
+  - PROCESS-NAME,Taxcom.exe
+
+  # МойОфис, Р7-Офис, КонсультантПлюс, Гарант, КОМПАС-3D
+  - PROCESS-NAME,MyOffice Text
+  - PROCESS-NAME,MyOffice Spreadsheet
+  - PROCESS-NAME,MyOffice Presentation
+  - PROCESS-NAME,MyOffice Mail
+  - PROCESS-NAME,MyOffice*
+  - PROCESS-NAME,MyOffice.exe
+  - PROCESS-NAME,R7-Office
+  - PROCESS-NAME,R7-Office*
+  - PROCESS-NAME,R7Office.exe
+  - PROCESS-NAME,cons.exe
+  - PROCESS-NAME,garant.exe
+  - PROCESS-NAME,F1Shell.exe
+  - PROCESS-NAME,KOMPAS.exe
+
+  # ============================================
+  # Финансы, антивирусы и утилиты
+  # ============================================
+  # WebMoney, QUIK
+  - PROCESS-NAME,WebMoney Keeper
+  - PROCESS-NAME,WebMoney*
+  - PROCESS-NAME,WMKeeper.exe
+  - PROCESS-NAME,WebMoney.exe
+  - PROCESS-NAME,quik.exe
+
+  # Антивирусы РФ (Kaspersky, Dr.Web)
+  - PROCESS-NAME,kav
+  - PROCESS-NAME,kavd
+  - PROCESS-NAME,avp.exe
+  - PROCESS-NAME,avpui.exe
+  - PROCESS-NAME,drwebd
+  - PROCESS-NAME,dwengine.exe
+  - PROCESS-NAME,dwservice.exe
+  - PROCESS-NAME,spideragent.exe
