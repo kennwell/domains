@@ -1,7 +1,7 @@
 # Source: https://raw.githubusercontent.com/ancored/ru-mobile-whitelist/release/ru-mobile-whitelist-sni.txt
 # Repo: https://github.com/ancored/ru-mobile-whitelist
 # Exceptions: whitelist-exceptions.lst
-# Source-SHA256: 021411670355b5a7ec67bd0297c2537987cae8e98e43a58bff507b27d5987a65
+# Source-SHA256: a363bb476b298ae5268538422e8880599b8bc1063d54174f23dbbd5fdae9a426
 +.1c-bitrix.ru
 +.1c.ru
 +.1cfresh.com
@@ -883,6 +883,7 @@
 +.payment.ru
 +.paywb.com
 +.paywb.ru
++.payzonaecom.com
 +.pchtbnk.ru
 +.penza.ru
 +.perekrestok.com
