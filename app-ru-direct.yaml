@@ -78,7 +78,6 @@ payload:
   - PROCESS-NAME,VK Messenger Helper
   - PROCESS-NAME,VK Calls
   - PROCESS-NAME,vk *
-  - PROCESS-NAME,ВКонтакте*
   - PROCESS-NAME,VK.exe
   - PROCESS-NAME,vk.exe
   - PROCESS-NAME,VKMessenger.exe
