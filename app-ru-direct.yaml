@@ -1,3 +1,5 @@
+# статичный, обновляется вручную.
+
 # Русские десктопные приложения (macOS и Windows) для маршрутизации напрямую (DIRECT / RU-PROXY).
 # Совместимо со Stash (macOS) и mihomo / Clash Meta (macOS, Windows).
 #
@@ -33,6 +35,7 @@ payload:
   - PROCESS-NAME,Яндекс Музыка Helper (Plugin)
   - PROCESS-NAME,Яндекс Музыка Helper (Renderer)
   - PROCESS-NAME,Яндекс Музыка*
+  - PROCESS-NAME-WILDCARD,Яндекс Музыка*
   - PROCESS-NAME,Yandex Music
   - PROCESS-NAME,YandexMusic
   - PROCESS-NAME,YandexMusic.exe
@@ -42,6 +45,7 @@ payload:
   - PROCESS-NAME,Yandex Messenger
   - PROCESS-NAME,Yandex Messenger Helper
   - PROCESS-NAME,Yandex Messenger*
+  - PROCESS-NAME-WILDCARD,Yandex Messenger*
   - PROCESS-NAME,YandexMessenger.exe
   - PROCESS-NAME,Punto Switcher
   - PROCESS-NAME,PuntoSwitcher.exe
@@ -78,6 +82,7 @@ payload:
   - PROCESS-NAME,VK Messenger Helper
   - PROCESS-NAME,VK Calls
   - PROCESS-NAME,vk *
+  - PROCESS-NAME-WILDCARD,vk *
   - PROCESS-NAME,VK.exe
   - PROCESS-NAME,vk.exe
   - PROCESS-NAME,VKMessenger.exe
@@ -127,6 +132,7 @@ payload:
   - PROCESS-NAME,Толк Helper (Plugin)
   - PROCESS-NAME,Толк Helper (Renderer)
   - PROCESS-NAME,Толк*
+  - PROCESS-NAME-WILDCARD,Толк*
   - PROCESS-NAME,Толк.exe
   - PROCESS-NAME,Kontur.Talk
   - PROCESS-NAME,Kontur.Talk.exe
@@ -144,6 +150,7 @@ payload:
   - PROCESS-NAME,Jazz Helper (Plugin)
   - PROCESS-NAME,Jazz Helper (Renderer)
   - PROCESS-NAME,Jazz*
+  - PROCESS-NAME-WILDCARD,Jazz*
   - PROCESS-NAME,Jazz.exe
   - PROCESS-NAME,SaluteJazz
   - PROCESS-NAME,SaluteJazz.exe
@@ -153,6 +160,7 @@ payload:
   # МТС Линк (Webinar), TrueConf, Пачка, Compass, eXpress, Dion, Squadus
   - PROCESS-NAME,МТС Линк
   - PROCESS-NAME,МТС Линк*
+  - PROCESS-NAME-WILDCARD,МТС Линк*
   - PROCESS-NAME,MTS Link
   - PROCESS-NAME,MTS Link Helper
   - PROCESS-NAME,MTSLink.exe
@@ -236,9 +244,11 @@ payload:
   - PROCESS-NAME,MyOffice Presentation
   - PROCESS-NAME,MyOffice Mail
   - PROCESS-NAME,MyOffice*
+  - PROCESS-NAME-WILDCARD,MyOffice*
   - PROCESS-NAME,MyOffice.exe
   - PROCESS-NAME,R7-Office
   - PROCESS-NAME,R7-Office*
+  - PROCESS-NAME-WILDCARD,R7-Office*
   - PROCESS-NAME,R7Office.exe
   - PROCESS-NAME,cons.exe
   - PROCESS-NAME,garant.exe
@@ -251,6 +261,7 @@ payload:
   # WebMoney, QUIK
   - PROCESS-NAME,WebMoney Keeper
   - PROCESS-NAME,WebMoney*
+  - PROCESS-NAME-WILDCARD,WebMoney*
   - PROCESS-NAME,WMKeeper.exe
   - PROCESS-NAME,WebMoney.exe
   - PROCESS-NAME,quik.exe

@@ -1,3 +1,5 @@
+# статичный, обновляется вручную
+
 # Приложения маршрутизации, прокси, VPN и туннелирования (macOS и Windows) для обхода TUN (DIRECT),
 # чтобы избежать зацикливания трафика (routing loop) и двойного туннелирования.
 # Совместимо со Stash (macOS) и mihomo / Clash Meta (macOS, Windows).
@@ -14,6 +16,7 @@ payload:
   - PROCESS-NAME,mihomo-local
   - PROCESS-NAME,mihomo-alpha
   - PROCESS-NAME,mihomo*
+  - PROCESS-NAME-WILDCARD,mihomo*
   - PROCESS-NAME,mihomo.exe
   - PROCESS-NAME,mihomo-alpha.exe
   - PROCESS-NAME,mihomo-windows-amd64.exe
@@ -104,6 +107,7 @@ payload:
   - PROCESS-NAME,HAPP
   - PROCESS-NAME,HAPP Plus
   - PROCESS-NAME,HAPP*
+  - PROCESS-NAME-WILDCARD,HAPP*
   - PROCESS-NAME,HappMenuBar
   - PROCESS-NAME,happ
   - PROCESS-NAME,happd
