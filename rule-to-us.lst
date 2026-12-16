@@ -1,4 +1,4 @@
-# отправлять трафик в US
+# отправляем в US
 
 # hosting
 +.the.hosting
@@ -12,16 +12,13 @@
 +.suno.com
 +.veed.io
 
-
 # ip info
-+.ipinfo.io
-+.ifconfig.co
-
+# +.ipinfo.io
+# +.ifconfig.co
 
 # brain music
-+.focusatwill.com
-+.brain.fm
-
+# +.focusatwill.com
+# +.brain.fm
 
 # чтобы оплаты были в долларах, а не в евро
 +.stripe.com

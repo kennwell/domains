@@ -1,3 +1,5 @@
+########################################################
+# сайты, которые не открываются в US
 # no US ip
 
 # bybit - дополнительно к geosite:bybit
@@ -8,12 +10,15 @@
 +.bybit.eu
 +.bybit.kz
 
+########################################################
+# далее
+
 # amediateka
 +.amediateka.ru
 +.amediateka.tech
 
 # kz
-+.hoster.kz
++.hoster.kz 
 
 +.pionex.com
 
@@ -25,7 +30,6 @@
 
 +.lichess.org
 +.lichess1.org
-+.lichess*.*
 
 # max
 # .ifconfig.me
@@ -39,7 +43,7 @@
 +.6s3yaq-inapps.appsflyersdk.com
 +.6s3yaq-launches.appsflyersdk.com
 
-# firebase не отправляем direct
+# firebase более не отправляем direct, чтобы не палить ip для agy
 # +.crashlyticsreports-pa.googleapis.com
 # +.firebaselogging-pa.googleapis.com
 # +.firebase-settings.crashlytics.com
@@ -51,6 +55,7 @@
 # +.apple-dns.net
 
 
+########################################################
 # сайты, которые открываются только внутри России
 
 
@@ -59,7 +64,8 @@
 +.simbad.pro
 +.taglitics.com
 +.tube.buzzoola.com
-+.hcaptcha.com # авито ее использует - при первом логине
+# авито ее использует - при первом логине
++.hcaptcha.com 
 
 # rutube
 +.vigo.one
