@@ -39,10 +39,11 @@
 +.6s3yaq-inapps.appsflyersdk.com
 +.6s3yaq-launches.appsflyersdk.com
 
-+.crashlyticsreports-pa.googleapis.com
-+.firebaselogging-pa.googleapis.com
+# firebase не отправляем direct
+# +.crashlyticsreports-pa.googleapis.com
+# +.firebaselogging-pa.googleapis.com
+# +.firebase-settings.crashlytics.com
 
-+.firebase-settings.crashlytics.com
 +.ocsp.globalsign.com
 
 
