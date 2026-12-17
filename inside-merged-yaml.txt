@@ -30,6 +30,7 @@
 +.a-vrv.akamaized.net
 +.aave.com
 +.ab.chatgpt.com
++.abb.com
 +.abc.xyz
 +.abercrombie.com
 +.abook-club.ru
@@ -61,6 +62,7 @@
 +.adobe.net
 +.adroll.com
 +.ads-twitter.com
++.ads.reddit.com
 +.ads.youtube.com
 +.adsense.com
 +.adsensecustomsearchads.com
@@ -380,6 +382,7 @@
 +.bosch.de
 +.boschaftermarket.com
 +.boschautoparts.com
++.boschdiagnostics.com
 +.botnadzor.org
 +.botvip.cn
 +.bradyid.com
@@ -465,6 +468,7 @@
 +.chainreactioncycles.com
 +.chameleon.io
 +.chaos.com
++.charge-test.com
 +.charhub.io
 +.charlestonroadregistry.com
 +.chat.com
@@ -611,6 +615,7 @@
 +.cursor.sh
 +.cursorapi.com
 +.cursorinfo.co.il
++.customer.io
 +.cvedetails.com
 +.cyberghostvpn.com
 +.cybersecurity-help.cz
@@ -652,6 +657,7 @@
 +.deepsource.io
 +.deepstatemap.live
 +.deezer.com
++.defense.gov
 +.delfi.lt
 +.delfi.lv
 +.delivery.2d.net.co
@@ -868,6 +874,7 @@
 +.exler.ru
 +.expandrive.com
 +.expres.online
++.extra-awards.com
 +.extremetech.com
 +.f1.com
 +.f95-zone.to
@@ -947,6 +954,7 @@
 +.flutterapp.com
 +.flyertalk.com
 +.fn-volga.ru
++.fncstatic.com
 +.fonge.org
 +.fontfiles.googleapis.com
 +.fonts.googleapis.com
@@ -1011,6 +1019,7 @@
 +.game.co.uk
 +.game8.co
 +.gamedistribution.com
++.gameloft.com
 +.gamesrepack.com
 +.gamestop.com
 +.gaming.amazon.com
@@ -1789,6 +1798,7 @@
 +.letyshops.com
 +.lgeapi.com
 +.lgthinq.com
++.lib.rs
 +.lib.rus.ec
 +.libgen.li
 +.libgen.rs
@@ -2083,6 +2093,7 @@
 +.oi.legal
 +.okx.com
 +.olx.ua
++.omnetpp.org
 +.omnissa.com
 +.omv-extras.org
 +.on.here
@@ -2243,6 +2254,7 @@
 +.pornhub.com
 +.pornhub.org
 +.pornolab.net
++.porsche.com
 +.portal.bgpmon.net
 +.portal.lviv.ua
 +.posle.media
