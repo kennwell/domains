@@ -31,5 +31,5 @@
 # Определение IP: api.ipify.org, checkip.amazonaws.com, ifconfig.me, ip.mail.ru, ipv4-internet.yandex.net, ipv6-internet.yandex.net.
 # Проверка доступности (детект VPN): calls.okcdn.ru, gosuslugi.ru, gstatic.com, main.telegram.org, mmg.whatsapp.net, mtalk.google.com, pushtrs.push.hicloud.com, pushtrs1.push.hicloud.com, token-drcn.push.dbankcloud.com.
 
-155.212.192.0/20
+# 155.212.192.0/20
 
