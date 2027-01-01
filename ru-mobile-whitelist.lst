@@ -1,7 +1,7 @@
 # Source: https://raw.githubusercontent.com/ancored/ru-mobile-whitelist/release/ru-mobile-whitelist-sni.txt
 # Repo: https://github.com/ancored/ru-mobile-whitelist
 # Exceptions: whitelist-exceptions.lst
-# Source-SHA256: 1bbcd18ce73de79b721cc9047462bdc1b9480dae36ea4c70bb607dff66aea9dc
+# Source-SHA256: 4d304825e3dae3ccd2f16f428c035522e4f16f937286eb241219e54235f6dbac
 +.1c-bitrix.ru
 +.1c.ru
 +.1cfresh.com
@@ -1231,6 +1231,7 @@
 +.tsaritsyn.ru
 +.tsbnk.ru
 +.tsk.ru
++.tt.ru
 +.tu-tu.ru
 +.tula.ru
 +.tularegion.ru
@@ -1358,6 +1359,7 @@
 +.vlg.ru
 +.vmailru.net
 +.vmeste-rf.tv
++.vneshtbank.ru
 +.volgadmin.ru
 +.volganet.net
 +.volgoduma.ru
