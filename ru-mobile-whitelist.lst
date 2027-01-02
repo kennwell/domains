@@ -1,7 +1,7 @@
 # Source: https://raw.githubusercontent.com/ancored/ru-mobile-whitelist/release/ru-mobile-whitelist-sni.txt
 # Repo: https://github.com/ancored/ru-mobile-whitelist
 # Exceptions: whitelist-exceptions.lst
-# Source-SHA256: 4d304825e3dae3ccd2f16f428c035522e4f16f937286eb241219e54235f6dbac
+# Source-SHA256: f68e2300e3c13cbe4229c135b781fe87813ce8b9b6a31a2a4ce2208214bcfd24
 +.1c-bitrix.ru
 +.1c.ru
 +.1cfresh.com
@@ -85,6 +85,7 @@
 +.alfa-fx.com
 +.alfa-pc.com
 +.alfa-usa.com
++.alfa.fp.f6.security
 +.alfa.me
 +.alfabank.com
 +.alfabank.ru
@@ -1382,6 +1383,7 @@
 +.vtb.com
 +.vtb.corp.ru
 +.vtb.digital
++.vtb.fp.f6.security
 +.vtb.fut.ru
 +.vtb.promo
 +.vtb.ru
